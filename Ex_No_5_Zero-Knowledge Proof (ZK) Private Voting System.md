@@ -58,12 +58,18 @@ contract ZKVoting {
 ```
 # Expected Output:
 Voters commit their votes privately.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a0f0a63a-f439-4baf-87c1-f1209993229f" />
 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/fb184bb4-0711-4f01-945e-ecabe7afc383" />
 
 When revealed, the contract verifies correctness but keeps votes anonymous.
+![Uploading image.png…]()
+
+
 
 
 Final result is publicly verifiable without exposing individual votes.
+![Uploading image.png…]()
 
 
 
