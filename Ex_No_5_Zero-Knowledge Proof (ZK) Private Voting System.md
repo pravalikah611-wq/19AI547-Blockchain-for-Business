@@ -63,13 +63,14 @@ Voters commit their votes privately.
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/fb184bb4-0711-4f01-945e-ecabe7afc383" />
 
 When revealed, the contract verifies correctness but keeps votes anonymous.
-![Uploading image.png…]()
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/327f94de-5663-49b4-909f-73fb4869a129" />
 
 
 
 
 Final result is publicly verifiable without exposing individual votes.
 ![Uploading image.png…]()
+
 
 
 
